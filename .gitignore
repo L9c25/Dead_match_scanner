@@ -1,0 +1,33 @@
+# Core source code & proprietary logic (NUNCA SUBIR)
+plugin/
+supabase/
+utils/
+
+# Secrets & Environment variables
+env.env
+*.env
+*.env.*
+.env*
+
+# Node & dependencies
+node_modules/
+package-lock.json
+
+# Builds & installer output
+dist/
+*.zip
+*.tar.gz
+*.exe
+
+# Subprojects
+website/
+
+# Temporary & internal files
+.temp/
+.agents/
+.vscode/
+.idea/
+*.tmp
+*.log
+write_crm_modal.js
+package.json
